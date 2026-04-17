@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trilhas e Cursos | Projeto Tomorrow</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        :root {
+            --cor-fundo: #000;
+            --cor-menu: #111;
+            --cor-borda-hover: #222;
+            --cor-texto-secundario: #ccc;
+            --cor-footer: #555;
+            --cor-branco: #ffffff;
+            --cor-azul-marinho: #0a1f44;
+            --cor-azul-claro: #4da6ff;
+            --cor-azul-medio: #2d5599;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--cor-fundo);
+            color: var(--cor-branco);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--cor-menu);
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 1px solid var(--cor-borda-hover);
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.5rem;
+        }
+
+        .logo-to {
+            color: var(--cor-azul-claro);
+        }
+
+        .logo-morrow {
+            color: var(--cor-azul-medio);
+        }
+
+        header p {
+            color: var(--cor-texto-secundario);
+        }
+
+        .btn-voltar {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 16px;
+            color: var(--cor-texto-secundario);
+            text-decoration: none;
+            border: 1px solid var(--cor-borda-hover);
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .btn-voltar:hover {
+            background-color: var(--cor-borda-hover);
+            color: var(--cor-branco);
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            color: var(--cor-texto-secundario);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .intro strong {
+            color: var(--cor-azul-claro);
+        }
+
+        .grid-trilhas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card-trilha {
+            background-color: var(--cor-menu);
+            border-radius: 8px;
+            padding: 2rem 1.5rem;
+            border: 1px solid var(--cor-menu);
+            border-top: 4px solid var(--cor-azul-marinho);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-trilha:hover {
+            transform: translateY(-5px);
+            border-color: var(--cor-borda-hover);
+            border-top: 4px solid var(--cor-azul-claro);
+            background-color: #161616;
+        }
+
+        .card-trilha h3 {
+            color: var(--cor-branco);
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        .card-trilha p {
+            color: var(--cor-texto-secundario);
+            flex-grow: 1;
+        }
+
+        .btn-acessar {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 10px 20px;
+            background-color: var(--cor-azul-marinho);
+            color: var(--cor-branco);
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            text-align: center;
+            border: 1px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .btn-acessar:hover {
+            background-color: transparent;
+            border: 1px solid var(--cor-azul-claro);
+            color: var(--cor-azul-claro);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--cor-footer);
+            font-size: 0.9rem;
+            margin-top: 2rem;
+            border-top: 1px solid var(--cor-borda-hover);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav id="barraLateral">
+
+
+        <div class="logo"><img src="logohtml.png"></div>
+
+        <ul class="lista">
+            <a href="index.html">
+                <li>Início</li>
+            </a>
+            <a href="cursos.html">
+                <li>Cursos</li>
+            </a>
+            <a href="pessoas.html">
+                <li>Pessoas</li>
+            </a>
+        </ul>
+
+    </nav>
+
+    <header>
+        <h1>Projeto <span class="logo-to">To</span><span class="logo-morrow">morrow</span></h1>
+        <p>Nossas Trilhas e Cursos</p>
+        <a href="pagina-anterior.html" class="btn-voltar">&larr; Voltar para a Home</a>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p>Explore nosso ecossistema de aprendizado, descubra os cursos que temos a oferecer e comece a trilhar o
+                caminho para um futuro mais capacitado na área de computação. Sua jornada começa aqui, o
+                <strong>potencial é infinito.</strong></p>
+        </section>
+
+        <section class="grid-trilhas">
+
+            <article class="card-trilha">
+                <h3>Trilha Back-end</h3>
+
+                <img src="design.png">
+
+                <p>Domine a lógica e a arquitetura por trás dos sistemas. Aprofunde-se em Orientação a Objetos,
+                    Estruturas de Dados e construa aplicações robustas utilizando Java e Python.</p>
+                <a href="#" class="btn-acessar">Explorar Back-end</a>
+            </article>
+
+            <article class="card-trilha">
+                <h3>Trilha Front-end</h3>
+
+                <img src="cursohtml.png" alt="">
+
+                <p>Crie interfaces dinâmicas, responsivas e focadas na experiência do usuário. Estude HTML, CSS moderno,
+                    JavaScript e os principais frameworks do mercado.</p>
+                <a href="#" class="btn-acessar">Explorar Front-end</a>
+            </article>
+
+            <article class="card-trilha">
+                <h3>Trilha de Dados</h3>
+
+                <img src="cienciadados.png" alt="">
+
+                <p>Entenda como modelar, estruturar e extrair valor da informação usando bancos de dados relacionais e
+                    conceitos fundamentais de análise de dados.</p>
+                <a href="#" class="btn-acessar">Explorar Dados</a>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projeto Tomorrow. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
